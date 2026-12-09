@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>MIKAL NOVA | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--bg:#080d18;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.13);--white:#f4f7ff;--muted:#9ba9c0;--cyan:#55e5ff;--blue:#55aaff}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:var(--bg);color:var(--white);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:520px;height:520px;border-radius:50%;filter:blur(100px);opacity:.15;pointer-events:none;z-index:-1}
+body:before{background:#287fff;top:-260px;left:-180px}body:after{background:#8955ff;right:-220px;bottom:-260px}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,90%);margin:auto}
+nav{position:fixed;z-index:10;top:14px;left:50%;transform:translateX(-50%);width:min(1120px,94%);padding:12px 20px;display:flex;align-items:center;justify-content:space-between;background:rgba(12,20,35,.82);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(20px)}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px "Space Grotesk"}.logo img{width:42px;height:42px;object-fit:cover;border-radius:10px}.logo span,.gradient{background:linear-gradient(100deg,#55aaff,#55e5ff,#a58bff);background-clip:text;color:transparent}
+.navlinks{display:flex;gap:24px}.navlinks a{font-size:13px;color:var(--muted)}.navlinks a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:0;color:white;font-size:22px}
+section{padding:105px 0;scroll-margin-top:65px}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:140px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid var(--line);border-radius:30px;background:var(--panel);font-size:11px;color:var(--cyan);margin-bottom:24px;letter-spacing:1px}
+.dot{width:7px;height:7px;background:#55e6a1;border-radius:50%;box-shadow:0 0 12px #55e6a1}
+h1{font:700 clamp(48px,8vw,86px)/1.05 "Space Grotesk";letter-spacing:-3px}.intro{color:var(--muted);line-height:1.9;font-size:14px;max-width:570px;margin:22px 0 27px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 19px;border-radius:12px;font-size:13px;font-weight:700;border:1px solid var(--line);transition:.25s}.btn.primary{background:linear-gradient(110deg,#2689ff,#675cff);border:0}.btn:hover{transform:translateY(-3px)}
+.portrait{width:min(310px,78vw);aspect-ratio:3/4;padding:7px;border-radius:30px;background:linear-gradient(140deg,#55d8ff,#7665ff);transform:rotate(2deg);box-shadow:0 20px 80px #368cff30}.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:24px}
+.profile-side{display:flex;justify-content:center;position:relative}.float-label{position:absolute;bottom:18px;right:-8px;padding:12px 15px;border:1px solid var(--line);background:#111d30eF;border-radius:12px;font-size:11px}
+.heading{margin-bottom:38px}.heading small{color:var(--cyan);letter-spacing:3px;font-size:11px;font-weight:700}.heading h2{font:700 clamp(32px,5vw,46px) "Space Grotesk";margin-top:12px}.heading p{color:var(--muted);font-size:13px;line-height:1.8;margin-top:12px;max-width:620px}
+.glass{background:var(--panel);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(16px)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.about{padding:27px}.about h3{font:600 20px "Space Grotesk";margin-bottom:14px}.about p{font-size:13px;line-height:1.9;color:var(--muted)}.details{display:grid;gap:15px}.details div{font-size:13px;color:var(--muted)}.details i{color:var(--cyan);width:25px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{padding:22px}.skill i{font-size:26px;color:var(--cyan);margin-bottom:13px}.skill h3{font-size:14px;margin-bottom:7px}.skill p{font-size:12px;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{overflow:hidden;transition:.25s}.project:hover{transform:translateY(-6px);border-color:#55aaff80}.project-art{height:170px;display:grid;place-items:center;font-size:58px}.finance{background:linear-gradient(135deg,#092e42,#116e82)}.web{background:linear-gradient(135deg,#161b49,#5645a0)}.holiday{background:linear-gradient(135deg,#16432f,#8b2438)}
+.project-body{padding:21px}.project-body small{font-size:10px;letter-spacing:2px;color:var(--cyan)}.project-body h3{font:600 19px "Space Grotesk";margin:10px 0}.project-body p{font-size:12px;line-height:1.8;color:var(--muted);min-height:88px}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0}.chips span{font-size:10px;padding:5px 8px;border-radius:6px;background:#398de51b;border:1px solid #398de533;color:#b9dfff}.project-link{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px;color:var(--cyan);font-size:11px;font-weight:700}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.value{padding:23px}.value i{color:var(--cyan);font-size:24px;margin-bottom:13px}.value h3{font-size:14px;margin-bottom:8px}.value p{font-size:12px;line-height:1.8;color:var(--muted)}
+.contact{padding:48px 22px;text-align:center;background:linear-gradient(130deg,#14284b99,#382c6299)}.contact h2{font:700 clamp(30px,5vw,44px) "Space Grotesk";margin:13px 0}.contact p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 auto 22px;max-width:550px}.social{display:flex;justify-content:center;gap:12px;margin-top:22px}.social a{width:40px;height:40px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center}.social a:hover{color:var(--cyan);border-color:var(--cyan)}
+footer{text-align:center;border-top:1px solid var(--line);padding:28px;color:var(--muted);font-size:11px}footer .logo{justify-content:center;margin-bottom:10px}
+.reveal{opacity:0;transform:translateY(20px);transition:.65s}.reveal.show{opacity:1;transform:none}
+.top{position:fixed;right:18px;bottom:18px;background:#287fff;width:42px;height:42px;border-radius:12px;display:grid;place-items:center}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr;text-align:center}.intro{margin:20px auto}.actions{justify-content:center}.profile-side{margin-top:25px}.about-grid{grid-template-columns:1fr}.projects{grid-template-columns:1fr 1fr}.navlinks{display:none;position:absolute;top:65px;left:0;width:100%;padding:20px;background:#101a2b;border:1px solid var(--line);border-radius:14px;flex-direction:column;text-align:center}.navlinks.active{display:flex}.menu{display:block}}
+@media(max-width:550px){section{padding:78px 0}.projects,.skills,.values{grid-template-columns:1fr}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#home"><img src="logo.png" alt="Logo Mikal Nova">MIKAL <span>NOVA.</span></a>
+  <div class="navlinks" id="navlinks">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </div>
+  <button class="menu" id="menu" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+</nav>
+
+<section class="hero" id="home"><div class="container hero-grid">
+  <div class="reveal">
+    <div class="pill"><span class="dot"></span> CREATIVE DEVELOPER / PPLG STUDENT</div>
+    <h1>HELLO,<br>I'M <span class="gradient">MIKAL.</span></h1>
+    <p class="intro">Saya Mikal, seorang pelajar Pengembangan Perangkat Lunak dan Gim (PPLG) yang tertarik pada website development, programming, desain digital, dan teknologi. Saya senang mengubah ide menjadi karya digital yang bermanfaat.</p>
+    <div class="actions"><a class="btn primary" href="#projects"><i class="fa-solid fa-code"></i> Lihat Project</a><a class="btn" href="#about">Tentang Saya <i class="fa-solid fa-arrow-down"></i></a></div>
+  </div>
+  <div class="profile-side reveal"><div class="portrait"><img src="profile.jpg" alt="Foto profil Mikal"></div><div class="float-label"><i class="fa-solid fa-crown" style="color:#55e5ff"></i> MIKAL NOVA</div></div>
+</div></section>
+
+<section id="about"><div class="container">
+  <div class="heading reveal"><small>01 / ABOUT ME</small><h2>Tentang <span class="gradient">Saya.</span></h2><p>Mengenal identitas, minat, dan perjalanan saya di dunia digital.</p></div>
+  <div class="about-grid">
+    <div class="glass about reveal"><h3>Who Am I?</h3><p>Halo! Saya Mikal. Saya menggunakan nama MIKAL NOVA sebagai identitas digital dan personal branding. Saya merupakan pelajar PPLG yang terus belajar membuat website, aplikasi, mengelola database, serta mengeksplorasi teknologi. Setiap project menjadi kesempatan untuk mengembangkan kemampuan dan pengalaman.</p></div>
+    <div class="glass about reveal"><h3>Personal Information</h3><div class="details"><div><i class="fa-solid fa-user"></i> Nama: Mikal</div><div><i class="fa-solid fa-laptop-code"></i> Identitas: MIKAL NOVA</div><div><i class="fa-solid fa-graduation-cap"></i> Pendidikan: Siswa PPLG</div><div><i class="fa-solid fa-location-dot"></i> Domisili: Sukabumi, Jawa Barat</div><div><i class="fa-solid fa-gamepad"></i> Hobi: Gaming dan teknologi</div></div></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="container">
+  <div class="heading reveal"><small>02 / MY SKILLS</small><h2>Technical <span class="gradient">Skills.</span></h2><p>Teknologi dan tools yang saya pelajari dalam mengembangkan project.</p></div>
+  <div class="skills">
+    <div class="glass skill reveal"><i class="fa-brands fa-html5"></i><h3>HTML</h3><p>Struktur halaman website.</p></div>
+    <div class="glass skill reveal"><i class="fa-brands fa-css3-alt"></i><h3>CSS</h3><p>Desain UI dan responsive layout.</p></div>
+    <div class="glass skill reveal"><i class="fa-brands fa-js"></i><h3>JavaScript</h3><p>Interaksi dan fungsi website.</p></div>
+    <div class="glass skill reveal"><i class="fa-brands fa-php"></i><h3>PHP</h3><p>Pengembangan backend.</p></div>
+    <div class="glass skill reveal"><i class="fa-solid fa-database"></i><h3>MySQL</h3><p>Pengelolaan database.</p></div>
+    <div class="glass skill reveal"><i class="fa-brands fa-python"></i><h3>Python</h3><p>Logika dan dasar pemrograman.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="container">
+  <div class="heading reveal"><small>03 / MY WORK</small><h2>Selected <span class="gradient">Projects.</span></h2><p>Karya digital saya. Tekan tombol untuk membuka project pada tab baru.</p></div>
+  <div class="projects">
+    <article class="glass project reveal"><div class="project-art finance"><i class="fa-solid fa-wallet"></i></div><div class="project-body"><small>PROJECT 01 / FINANCE</small><h3>APK Finance</h3><p>Aplikasi pengelolaan keuangan pribadi untuk mencatat pemasukan, pengeluaran, anggaran, tabungan, dan melihat laporan keuangan.</p><div class="chips"><span>Finance</span><span>Dashboard</span><span>Web App</span></div><a class="project-link" href="https://astharot-maker.github.io/finally-finance/index.html" target="_blank" rel="noopener">BUKA PROJECT <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
+    <article class="glass project reveal"><div class="project-art web"><i class="fa-solid fa-code"></i></div><div class="project-body"><small>PROJECT 02 / WEBSITE</small><h3>Portfolio Website</h3><p>Website personal branding untuk menampilkan profil, kemampuan, karya digital, dan identitas kreator.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div><a class="project-link" href="https://astharot-maker.github.io/website/index.html" target="_blank" rel="noopener">BUKA PROJECT <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
+    <article class="glass project reveal"><div class="project-art holiday"><i class="fa-solid fa-tree"></i></div><div class="project-body"><small>PROJECT 03 / CREATIVE WEB</small><h3>Ucapan Selamat Natal</h3><p>Website ucapan Natal dengan pengalaman digital yang interaktif dan pesan perayaan yang dapat dibagikan.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Creative</span></div><a class="project-link" href="https://astharot-maker.github.io/ucapan/index.html" target="_blank" rel="noopener">BUKA PROJECT <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
+  </div>
+</div></section>
+
+<section><div class="container">
+  <div class="heading reveal"><small>04 / MY PRINCIPLES</small><h2>Learn. Build. <span class="gradient">Evolve.</span></h2><p>Prinsip yang menemani perjalanan saya dalam dunia teknologi.</p></div>
+  <div class="values">
+    <div class="glass value reveal"><i class="fa-solid fa-lightbulb"></i><h3>Learn</h3><p>Terus mempelajari hal baru dan meningkatkan pengetahuan teknologi.</p></div>
+    <div class="glass value reveal"><i class="fa-solid fa-laptop-code"></i><h3>Build</h3><p>Mengembangkan ide menjadi aplikasi dan website yang dapat digunakan.</p></div>
+    <div class="glass value reveal"><i class="fa-solid fa-rocket"></i><h3>Evolve</h3><p>Berkembang melalui pengalaman, eksperimen, dan evaluasi.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="container"><div class="glass contact reveal">
+  <small style="color:#55e5ff;letter-spacing:3px">05 / LET'S CONNECT</small><h2>Let's Create <span class="gradient">Something.</span></h2>
+  <p>Saya terbuka untuk ide, kolaborasi, dan berbagai project digital. Mari menciptakan sesuatu yang menarik.</p>
+  <a class="btn primary" href="https://github.com/astharot-maker" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Kunjungi GitHub</a>
+  <div class="social"><a href="https://github.com/astharot-maker" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://astharot-maker.github.io/website/index.html" target="_blank" rel="noopener" aria-label="Website"><i class="fa-solid fa-globe"></i></a></div>
+</div></div></section>
+
+<footer><div class="logo"><img src="logo.png" alt="Logo">MIKAL <span>NOVA.</span></div>© 2026 MIKAL NOVA. All Rights Reserved.<br><br>LEARN / BUILD / EVOLVE.</footer>
+<a class="top" href="#home" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{links.classList.toggle('active');menu.innerHTML=links.classList.contains('active')?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>'});
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('active');menu.innerHTML='<i class="fa-solid fa-bars"></i>'}));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
